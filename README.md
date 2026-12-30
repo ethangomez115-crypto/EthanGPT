@@ -355,3 +355,17 @@ button only hands a search to your browser. It installs as an update over v2
 - **Stage 4** — dataset, batching, loss, manual backprop, Adam, checkpoints.
 - **Stage 5** — train the neural transformer and connect generation to chat.
 - **Stage 6** — evaluation, better data, scaling within the phone's limits.
+
+---
+
+## Project health and contribution
+
+This repository is an educational experiment. The offline language model is a count-based N-gram model; it is not a neural transformer. Please keep descriptions, benchmarks, and demos precise about that distinction.
+
+- [Roadmap](ROADMAP.md) — planned work; unchecked items are not yet complete.
+- [Contributing guide](CONTRIBUTING.md) — how to propose and test changes.
+- [Security policy](SECURITY.md) — responsible vulnerability reporting.
+- [Bug report template](.github/ISSUE_TEMPLATE/bug_report.md)
+- [Feature request template](.github/ISSUE_TEMPLATE/feature_request.md)
+
+Contributions are welcome. Please describe what you changed, why it helps, and the exact checks you ran. Never commit API keys, passwords, private conversations, or personal data.
